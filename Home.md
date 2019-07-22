@@ -1,0 +1,32 @@
+# Dépendence
+
+* better-sqlite-pool
+* better-sqlite3
+* body-parser
+* chalk
+* discord.js
+* discord.js-lavalink
+* dotenv
+* ejs
+* enmap
+* express
+* express-passport
+* express-session
+* ffmpeg
+* ffmpeg-binaries
+* helmet
+* iheart
+* klaw
+* lowdb
+* marked
+* memorystore
+* moment
+* moment-duration-format
+* ms
+* node-opus
+* node-superfetch
+* nodemon(non obligatoire)
+* passport
+* passport-discord
+* readline-sync
+* snekfetch
